@@ -1,7 +1,4 @@
 
-
-# stockin': Requirements and Specification  
-  
 ## Document Revision History
    Rev. 1.0 2020-10-17 - initial version
 
