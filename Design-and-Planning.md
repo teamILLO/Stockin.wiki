@@ -1,4 +1,4 @@
-
+## # 
 ## Document Revision History
    Rev. 1.0 2020-10-31 - initial version
 
@@ -305,6 +305,13 @@ That is, “Group” model and “Stock” model is “many to many” relations
 #### ``` api/stocks/:stock_id ```
 - GET
    * response form : ``` {“id”: id, “title”: string, “code”: string, “sector”: string, “price”: integer, “highest_price”: integer, “lowest_price”: integer, “trade_volume”: integer, “trade_value”: integer, “start_price”: integer, “yesterday_price”: integer, “amount”: integer, “is_kospi”: boolean} ```
+   * Success : status 200
+- AuthenticateError : status 401
+- NotAllowedMethod : status 405
+
+#### ``` api/stocks/top5 ```
+- GET
+   * response form : ``` [{“id” : id, “score”: int}, {“id” : id, “score”: int}, .......] ```
    * Success : status 200
 - AuthenticateError : status 401
 - NotAllowedMethod : status 405
